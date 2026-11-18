@@ -1,0 +1,10 @@
+{"id": "c01", "input": "razorpay create order", "reference": ["rzp-orders"], "tags": {"lang": "en", "category": "orders", "difficulty": "easy"}}
+{"id": "c02", "input": "how to refund a razorpay payment", "reference": ["rzp-refunds"], "tags": {"lang": "en", "category": "refunds", "difficulty": "easy"}}
+{"id": "c03", "input": "verify webhook signature", "reference": ["rzp-webhooks"], "tags": {"lang": "en", "category": "webhooks", "difficulty": "easy"}}
+{"id": "c04", "input": "cashfree payout status check", "reference": ["cf-payout-status"], "tags": {"lang": "en", "category": "payouts", "difficulty": "easy"}}
+{"id": "c05", "input": "upi payment link", "reference": ["setu-upi-deeplink"], "tags": {"lang": "en", "category": "upi", "difficulty": "easy"}}
+{"id": "c06", "input": "account aggregator consent", "reference": ["setu-aa"], "tags": {"lang": "en", "category": "aa", "difficulty": "easy"}}
+{"id": "c07", "input": "razorpay pe paisa wapas kaise kare", "reference": ["rzp-refunds"], "tags": {"lang": "hinglish", "category": "refunds", "difficulty": "medium"}}
+{"id": "c08", "input": "cashfree se bank account mein paisa bhejo", "reference": ["cf-payouts"], "tags": {"lang": "hinglish", "category": "payouts", "difficulty": "medium"}}
+{"id": "c09", "input": "customer ko paisa wapas karna hai", "reference": ["rzp-refunds"], "tags": {"lang": "hinglish", "category": "refunds", "difficulty": "hard"}}
+{"id": "c10", "input": "setu se bijli ka bill bharna", "reference": ["setu-bbps"], "tags": {"lang": "hinglish", "category": "bbps", "difficulty": "medium"}}
