@@ -1,13 +1,10 @@
-from functools import partial
-
 import pytest
 
 from evalkit import store
-from evalkit.evaluators.retrieval import mrr, ndcg, recall_at_k
 from evalkit.report import compare, regressions
 from evalkit.runner import run
 from evalkit.schemas import Output, RunResult, Score
-from targets.stub_retriever import VARIANTS
+from targets.stub_retriever import EVALUATORS, VARIANTS
 
 
 def rr(case_id, lang, value, passed):
@@ -50,13 +47,6 @@ def test_compare_no_shared_cases(tmp_path):
     store.save_run(conn, "new", "v2", "ds", "h", [rr("b", "en", 1.0, True)])
     with pytest.raises(ValueError, match="no case ids"):
         compare(conn, "base", "new")
-
-
-EVALUATORS = {
-    "recall_at_3": partial(recall_at_k, k=3, threshold=1.0),
-    "mrr_at_3": partial(mrr, k=3, threshold=1.0),
-    "ndcg_at_3": partial(ndcg, k=3, threshold=0.8),
-}
 
 
 def test_stub_variants_end_to_end(tmp_path):

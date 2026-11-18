@@ -7,6 +7,7 @@ doesn't, so some Hinglish queries get worse. That gives compare a known regressi
 import re
 from functools import partial
 
+from evalkit.evaluators.retrieval import mrr, ndcg, recall_at_k
 from evalkit.schemas import Output
 
 CORPUS = {
@@ -40,3 +41,8 @@ def search(query: str, synonyms: bool = True, top_k: int = 5) -> Output:
 
 
 VARIANTS = {"baseline": search, "no_synonyms": partial(search, synonyms=False)}
+EVALUATORS = {
+    "recall_at_3": partial(recall_at_k, k=3, threshold=1.0),
+    "mrr_at_3": partial(mrr, k=3, threshold=1.0),
+    "ndcg_at_3": partial(ndcg, k=3, threshold=0.8),
+}
