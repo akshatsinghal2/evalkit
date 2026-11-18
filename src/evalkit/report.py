@@ -63,5 +63,5 @@ def compare(conn: sqlite3.Connection, base_id: str, new_id: str) -> str:
     out += ["", f"regressions (passed in base, failed in new): {len(regs)}"]
     for cid, n in regs:
         b, w = base[cid].scores[n], new[cid].scores[n]
-        out.append(f"  {cid:<10}{n:<16}{b.value:.4f} -> {w.value:.4f}  {w.reason}")
+        out.append(f"  {cid:<10} {n:<16}{b.value:.4f} -> {w.value:.4f}  {w.reason}")
     return "\n".join(out)
