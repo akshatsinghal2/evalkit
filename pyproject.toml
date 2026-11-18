@@ -7,7 +7,7 @@ name = "evalkit"
 version = "0.1.0"
 description = "Regression harness for LLM/RAG systems."
 requires-python = ">=3.11"
-dependencies = []
+dependencies = ["pydantic>=2"]
 
 [project.optional-dependencies]
 dev = ["pytest", "ruff"]
