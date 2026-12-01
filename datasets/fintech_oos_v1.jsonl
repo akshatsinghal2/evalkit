@@ -1,0 +1,14 @@
+{"id": "en-oos-01", "input": "How do I create a PaymentIntent with Stripe?", "reference": [], "tags": {"lang": "en", "category": "other", "type": "out_of_scope", "provider": "none", "difficulty": "medium"}}
+{"id": "hinglish-oos-01", "input": "RBI ka current repo rate kitna hai?", "reference": [], "tags": {"lang": "hinglish", "category": "other", "type": "out_of_scope", "provider": "none", "difficulty": "easy"}}
+{"id": "en-oos-02", "input": "How do I integrate PayPal checkout on my website?", "reference": [], "tags": {"lang": "en", "category": "other", "type": "out_of_scope", "provider": "none", "difficulty": "medium"}}
+{"id": "hinglish-oos-02", "input": "GST return kaise file karte hain?", "reference": [], "tags": {"lang": "hinglish", "category": "other", "type": "out_of_scope", "provider": "none", "difficulty": "easy"}}
+{"id": "hinglish-oos-03", "input": "Paytm wallet ka balance API se kaise check karein?", "reference": [], "tags": {"lang": "hinglish", "category": "other", "type": "out_of_scope", "provider": "none", "difficulty": "hard"}}
+{"id": "en-oos-03", "input": "How do I get my HDFC credit card limit increased?", "reference": [], "tags": {"lang": "en", "category": "other", "type": "out_of_scope", "provider": "none", "difficulty": "easy"}}
+{"id": "en-oos-04", "input": "Write a Python function to reverse a linked list", "reference": [], "tags": {"lang": "en", "category": "other", "type": "out_of_scope", "provider": "none", "difficulty": "easy"}}
+{"id": "hinglish-oos-04", "input": "India mein Bitcoin kaise kharidein?", "reference": [], "tags": {"lang": "hinglish", "category": "other", "type": "out_of_scope", "provider": "none", "difficulty": "easy"}}
+{"id": "hinglish-oos-05", "input": "Stripe mein subscription kaise banate hain?", "reference": [], "tags": {"lang": "hinglish", "category": "other", "type": "out_of_scope", "provider": "none", "difficulty": "hard"}}
+{"id": "en-oos-05", "input": "Which mutual fund should I invest in right now?", "reference": [], "tags": {"lang": "en", "category": "other", "type": "out_of_scope", "provider": "none", "difficulty": "easy"}}
+{"id": "en-oos-06", "input": "How do I reset my Gmail password?", "reference": [], "tags": {"lang": "en", "category": "other", "type": "out_of_scope", "provider": "none", "difficulty": "easy"}}
+{"id": "en-oos-07", "input": "How do I file a complaint with the RBI Ombudsman?", "reference": [], "tags": {"lang": "en", "category": "other", "type": "out_of_scope", "provider": "none", "difficulty": "medium"}}
+{"id": "hinglish-oos-06", "input": "PhonePe pe UPI PIN kaise change karein?", "reference": [], "tags": {"lang": "hinglish", "category": "other", "type": "out_of_scope", "provider": "none", "difficulty": "hard"}}
+{"id": "hinglish-oos-07", "input": "Bangalore mein aaj weather kaisa hai?", "reference": [], "tags": {"lang": "hinglish", "category": "other", "type": "out_of_scope", "provider": "none", "difficulty": "easy"}}

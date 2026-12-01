@@ -13,6 +13,8 @@ class Case(BaseModel):
 class Output(BaseModel):
     text: str = ""
     retrieved: list[str] = []  # doc ids, best first
+    contexts: list[str] = []  # passages the answer was based on
+    refused: bool = False
     latency_ms: float | None = None
     tokens: int | None = None
 
