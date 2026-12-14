@@ -217,14 +217,9 @@ gates.yaml          CI thresholds
 ```
 
 ## Limitations and roadmap
-
-- **No real-model numbers yet.** The 150-case retrieval benchmark has not been run end to end on the real search engine, and the judge has no agreement numbers until the labels are filled in.
-- **The search engine returns pages, not answers**, so the judge is not yet part of live runs. An answer generator would close that gap.
 - **Out-of-scope cases need their own evaluator**, for example a cut-off on the reranker's top score.
 - **Gates are absolute bounds.** Comparing against the last run on `main` would need stored baselines.
 - **References need a human audit.** Several were chosen from page openings and keyword searches rather than full-page reads.
-- **Red-team bias.** The attacks and the guardrails were written by the same person, so the "after" numbers are optimistic.
-
 ## Data note
 
 `datasets/fintech_v1.jsonl` stores URLs only. `datasets/labels.jsonl` contains short passages copied from the public Razorpay, Cashfree and Setu documentation, for evaluation purposes. All PII in the red-team set is synthetic.
